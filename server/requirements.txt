@@ -6,4 +6,4 @@ pydantic==2.14.4
 httpx==0.28.1
 httpcore==1.0.9
 # Gemini through the Agent Development Kit. Only used when GEMINI_API_KEY is set; the scanner works without it.
-google-adk==2.15.0
+google-adk==2.15.1
