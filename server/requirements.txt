@@ -1,6 +1,6 @@
 # Direct dependencies of the scanner, pinned. pip resolves the rest.
 # The versions are the ones the tests ran against (see server/README.md).
-fastapi==0.165.0
+fastapi==0.165.1
 uvicorn==0.54.0
 pydantic==2.14.4
 httpx==0.28.1
